@@ -80,7 +80,6 @@ func prepopulate(dbConn *gorm.DB) error {
 		return nil
 	}
 	// create drink menu
-		// create drink menu
 	drinks := []model.Drink{
 		{Name: "Beer", Price: 3.5, Description: "Cold lager"},
 		{Name: "Spritzer", Price: 3.0, Description: "White wine with sparkling water"},
